@@ -1,0 +1,94 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-25 23:13:31.290851",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "job_description",
+  "hourly_rate",
+  "labour_amount",
+  "status",
+  "labour_amount_copy",
+  "column_break_wzjl",
+  "technician",
+  "planned_hours",
+  "actual_hours",
+  "start_time",
+  "end_time"
+ ],
+ "fields": [
+  {
+   "fieldname": "job_description",
+   "fieldtype": "Data",
+   "label": "Job Description"
+  },
+  {
+   "fieldname": "hourly_rate",
+   "fieldtype": "Currency",
+   "label": "Hourly Rate"
+  },
+  {
+   "fieldname": "labour_amount",
+   "fieldtype": "Currency",
+   "label": "Labour Amount"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nProgress\nPaused\nCompleted\nCancelled"
+  },
+  {
+   "fieldname": "labour_amount_copy",
+   "fieldtype": "Currency",
+   "label": "Labour Amount Copy"
+  },
+  {
+   "fieldname": "column_break_wzjl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "technician",
+   "fieldtype": "Link",
+   "label": "Technician",
+   "options": "Technician"
+  },
+  {
+   "fieldname": "planned_hours",
+   "fieldtype": "Float",
+   "label": "Planned Hours"
+  },
+  {
+   "fieldname": "actual_hours",
+   "fieldtype": "Float",
+   "label": "Actual Hours"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Datetime",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Datetime",
+   "label": "End Time"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-25 23:19:36.146184",
+ "modified_by": "Administrator",
+ "module": "Vehicle Service System",
+ "name": "Vehicle RO Job",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

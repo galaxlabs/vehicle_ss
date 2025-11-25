@@ -1,0 +1,126 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-25 22:06:43.095937",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "default_spare_parts_warehouse",
+  "default_item_group_parts",
+  "primary_service_advisor_role",
+  "notify_customer_by_email",
+  "notify_customer_by_whatsapp",
+  "column_break_rjrs",
+  "default_service_warehouse",
+  "default_item_group_labour",
+  "default_service_charge_item",
+  "auto_create_appointments",
+  "auto_create_service_reminders",
+  "default_service_bay"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "column_break_rjrs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_service_warehouse",
+   "fieldtype": "Link",
+   "label": "Default Service Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "default_spare_parts_warehouse",
+   "fieldtype": "Link",
+   "label": "Default Spare Parts Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "default_item_group_parts",
+   "fieldtype": "Link",
+   "label": "Default Item Group (Parts)",
+   "options": "Item Group"
+  },
+  {
+   "fieldname": "default_item_group_labour",
+   "fieldtype": "Link",
+   "label": "Default Item Group (Labour)",
+   "options": "Item Group"
+  },
+  {
+   "fieldname": "primary_service_advisor_role",
+   "fieldtype": "Link",
+   "label": "Primary Service Advisor Role",
+   "options": "Role"
+  },
+  {
+   "default": "1",
+   "fieldname": "notify_customer_by_email",
+   "fieldtype": "Check",
+   "label": "Notify Customer by Email"
+  },
+  {
+   "default": "1",
+   "fieldname": "notify_customer_by_whatsapp",
+   "fieldtype": "Check",
+   "label": "Notify Customer by WhatsApp"
+  },
+  {
+   "fieldname": "default_service_charge_item",
+   "fieldtype": "Link",
+   "label": "Default Service Charge Item",
+   "link_filters": "[[\"Item\",\"is_stock_item\",\"=\",0]]",
+   "options": "Item"
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_create_appointments",
+   "fieldtype": "Check",
+   "label": "Auto Create Appointments"
+  },
+  {
+   "default": "1",
+   "fieldname": "auto_create_service_reminders",
+   "fieldtype": "Check",
+   "label": "Auto Create Service Reminders"
+  },
+  {
+   "fieldname": "default_service_bay",
+   "fieldtype": "Data",
+   "label": "Default Service Bay"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-11-25 22:19:36.464945",
+ "modified_by": "Administrator",
+ "module": "Vehicle Service System",
+ "name": "Vehicle Service Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
